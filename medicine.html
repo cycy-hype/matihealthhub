@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medicine | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="medicine.html" class="active">Medicine</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right">
+      <a class="btn solid-botton" href="emergency.html">Emergency</a>
+      <a class="btn" href="settings.html">Settings</a>
+      <a class="btn" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <h1>Medicine</h1>
+      <p>Search, compare prices and order your medicines online.</p>
+    </section>
+
+    <div class="wrap">
+
+      <form class="search big-search" action="medicine.html" method="get">
+        <input type="text" name="q" placeholder="Search medicine..." aria-label="Search medicine">
+        <button class="btn solid-botton" type="submit">Search</button>
+      </form>
+
+      <input type="radio" name="cat" id="c-all" checked>
+      <input type="radio" name="cat" id="c-pain">
+      <input type="radio" name="cat" id="c-vit">
+      <input type="radio" name="cat" id="c-all-g">
+      <input type="radio" name="cat" id="c-antibiotic">
+      <input type="radio" name="cat" id="c-heart">
+      <input type="radio" name="cat" id="c-diab">
+      <input type="radio" name="cat" id="c-gut">
+      <input type="radio" name="cat" id="c-resp">
+      <input type="radio" name="cat" id="c-mind">
+      <input type="radio" name="cat" id="c-other">
+
+      <div class="chips">
+        <label class="chip" for="c-all">All</label>
+        <label class="chip" for="c-pain">Pain relief</label>
+        <label class="chip" for="c-vit">Vitamins</label>
+        <label class="chip" for="c-all-g">Allergy</label>
+        <label class="chip" for="c-antibiotic">Antibiotics</label>
+        <label class="chip" for="c-heart">Heart &amp; BP</label>
+        <label class="chip" for="c-diab">Diabetes</label>
+        <label class="chip" for="c-gut">Stomach</label>
+        <label class="chip" for="c-resp">Respiratory</label>
+        <label class="chip" for="c-mind">Mental health</label>
+        <label class="chip" for="c-other">Hormones &amp; others</label>
+      </div>
+
+      <div class="grid medgrid">
+
+        <!-- Pain relief  -->
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/paracetamol.jpg" alt="Paracetamol 500mg">
+          <b>Paracetamol 500mg</b>
+          <small>Paracetamol · Analgesic/Antipyretic · OTC</small>
+          <div class="med-foot">
+            <span class="price">2.00 PHP</span>
+            <button type="button" class="btn add" data-name="Paracetamol 500mg" data-price="2">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/ibuprofen.jpg" alt="Ibuprofen 400mg">
+          <b>Ibuprofen 400mg</b>
+          <small>Ibuprofen · NSAID · OTC</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Ibuprofen 400mg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/mefenamic-acid.jpg" alt="Mefenamic acid 500mg">
+          <b>Mefenamic acid 500mg</b>
+          <small>Mefenamic acid · NSAID · OTC</small>
+          <div class="med-foot">
+            <span class="price">4.00 PHP</span>
+            <button type="button" class="btn add" data-name="Mefenamic acid 500mg" data-price="4">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/diclofenac.jpg" alt="Diclofenac 50mg">
+          <b>Diclofenac 50mg</b>
+          <small>Diclofenac · NSAID · Rx</small>
+          <div class="med-foot">
+            <span class="price">6.00 PHP</span>
+            <button type="button" class="btn add" data-name="Diclofenac 50mg" data-price="6">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/naproxen.jpg" alt="Naproxen 550mg">
+          <b>Naproxen 550mg</b>
+          <small>Naproxen · NSAID · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Naproxen 550mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/ketorolac.jpg" alt="Ketorolac 10mg">
+          <b>Ketorolac 10mg</b>
+          <small>Ketorolac · NSAID · Rx</small>
+          <div class="med-foot">
+            <span class="price">12.00 PHP</span>
+            <button type="button" class="btn add" data-name="Ketorolac 10mg" data-price="12">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/meloxicam.jpg" alt="Meloxicam 15mg">
+          <b>Meloxicam 15mg</b>
+          <small>Meloxicam · NSAID · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Meloxicam 15mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/celecoxib.jpg" alt="Celecoxib 200mg">
+          <b>Celecoxib 200mg</b>
+          <small>Celecoxib · NSAID · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Celecoxib 200mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/etoricoxib.jpg" alt="Etoricoxib 90mg">
+          <b>Etoricoxib 90mg</b>
+          <small>Etoricoxib · NSAID · Rx</small>
+          <div class="med-foot">
+            <span class="price">35.00 PHP</span>
+            <button type="button" class="btn add" data-name="Etoricoxib 90mg" data-price="35">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/tramadol.jpg" alt="Tramadol 50mg">
+          <b>Tramadol 50mg</b>
+          <small>Tramadol · Analgesic (controlled) · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Tramadol 50mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med pain">
+          <img loading="lazy" class="img-placeholder" src="Photos/tramadol-paracetamol.jpg" alt="Tramadol/Paracetamol 37.5/325mg">
+          <b>Tramadol/Paracetamol 37.5/325mg</b>
+          <small>Tramadol-paracetamol · Analgesic (controlled) · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Tramadol/Paracetamol 37.5/325mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <!-- Vitamins and supplements  -->
+        <div class="card med vit">
+          <img loading="lazy" class="img-placeholder" src="Photos/VitaminsC.jpg" alt="Vitamins C 500mg">
+          <b>Vitamins C 500mg</b>
+          <small>Ascorbic acid · Vitamins</small>
+          <div class="med-foot">
+            <span class="price">18.00 PHP</span>
+            <button type="button" class="btn add" data-name="Vitamins C 500mg" data-price="18">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med vit">
+          <img loading="lazy" class="img-placeholder" src="Photos/folic-acid.jpg" alt="Folic acid 5mg">
+          <b>Folic acid 5mg</b>
+          <small>Folic acid · Hematinic · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Folic acid 5mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med vit">
+          <img loading="lazy" class="img-placeholder" src="Photos/ferrous-sulfate.jpg" alt="Ferrous sulfate 325mg">
+          <b>Ferrous sulfate 325mg</b>
+          <small>Ferrous sulfate · Hematinic · OTC</small>
+          <div class="med-foot">
+            <span class="price">2.00 PHP</span>
+            <button type="button" class="btn add" data-name="Ferrous sulfate 325mg" data-price="2">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med vit">
+          <img loading="lazy" class="img-placeholder" src="Photos/calcium-carbonate-vitamin-d3.jpg" alt="Calcium carbonate + Vitamin D3">
+          <b>Calcium carbonate + Vitamin D3</b>
+          <small>Calcium carbonate-cholecalciferol · Supplement · OTC</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Calcium carbonate + Vitamin D3" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <!-- Allergy  -->
+
+        <div class="card med allergy">
+          <img loading="lazy" class="img-placeholder" src="Photos/cetirizine.jpg" alt="Cetirizine 10mg">
+          <b>Cetirizine 10mg</b>
+          <small>Cetirizine · Antihistamine · OTC</small>
+          <div class="med-foot">
+            <span class="price">4.00 PHP</span>
+            <button type="button" class="btn add" data-name="Cetirizine 10mg" data-price="4">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med allergy">
+          <img loading="lazy" class="img-placeholder" src="Photos/loratadine.jpg" alt="Loratadine 10mg">
+          <b>Loratadine 10mg</b>
+          <small>Loratadine · Antihistamine · OTC</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Loratadine 10mg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med allergy">
+          <img loading="lazy" class="img-placeholder" src="Photos/levocetirizine.jpg" alt="Levocetirizine 5mg">
+          <b>Levocetirizine 5mg</b>
+          <small>Levocetirizine · Antihistamine · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Levocetirizine 5mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med allergy">
+          <img loading="lazy" class="img-placeholder" src="Photos/fexofenadine.jpg" alt="Fexofenadine 120mg">
+          <b>Fexofenadine 120mg</b>
+          <small>Fexofenadine · Antihistamine · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Fexofenadine 120mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <!-- Antibiotics -->
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/amoxicillin.jpg" alt="Amoxicillin 500mg">
+          <b>Amoxicillin 500mg</b>
+          <small>Amoxicillin · Antibiotics · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Amoxicillin 500mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/co-amoxiclav.jpg" alt="Co-amoxiclav 625mg">
+          <b>Co-amoxiclav 625mg</b>
+          <small>Amoxicillin-clavulanate · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">25.00 PHP</span>
+            <button type="button" class="btn add" data-name="Co-amoxiclav 625mg" data-price="25">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/azithromycin.jpg" alt="Azithromycin 500mg">
+          <b>Azithromycin 500mg</b>
+          <small>Azithromycin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">50.00 PHP</span>
+            <button type="button" class="btn add" data-name="Azithromycin 500mg" data-price="50">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/cefalexin.jpg" alt="Cefalexin 500mg">
+          <b>Cefalexin 500mg</b>
+          <small>Cefalexin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Cefalexin 500mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/cefuroxime.jpg" alt="Cefuroxime 500mg">
+          <b>Cefuroxime 500mg</b>
+          <small>Cefuroxime · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">40.00 PHP</span>
+            <button type="button" class="btn add" data-name="Cefuroxime 500mg" data-price="40">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/cefixime.jpg" alt="Cefixime 200mg">
+          <b>Cefixime 200mg</b>
+          <small>Cefixime · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">40.00 PHP</span>
+            <button type="button" class="btn add" data-name="Cefixime 200mg" data-price="40">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/cefaclor.jpg" alt="Cefaclor 500mg">
+          <b>Cefaclor 500mg</b>
+          <small>Cefaclor · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Cefaclor 500mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/ciprofloxacin.jpg" alt="Ciprofloxacin 500mg">
+          <b>Ciprofloxacin 500mg</b>
+          <small>Ciprofloxacin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Ciprofloxacin 500mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/levofloxacin.jpg" alt="Levofloxacin 500mg">
+          <b>Levofloxacin 500mg</b>
+          <small>Levofloxacin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">25.00 PHP</span>
+            <button type="button" class="btn add" data-name="Levofloxacin 500mg" data-price="25">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/moxifloxacin.jpg" alt="Moxifloxacin 400mg">
+          <b>Moxifloxacin 400mg</b>
+          <small>Moxifloxacin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">60.00 PHP</span>
+            <button type="button" class="btn add" data-name="Moxifloxacin 400mg" data-price="60">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/clarithromycin.jpg" alt="Clarithromycin 500mg">
+          <b>Clarithromycin 500mg</b>
+          <small>Clarithromycin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">45.00 PHP</span>
+            <button type="button" class="btn add" data-name="Clarithromycin 500mg" data-price="45">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/erythromycin.jpg" alt="Erythromycin 500mg">
+          <b>Erythromycin 500mg</b>
+          <small>Erythromycin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Erythromycin 500mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/roxithromycin.jpg" alt="Roxithromycin 150mg">
+          <b>Roxithromycin 150mg</b>
+          <small>Roxithromycin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Roxithromycin 150mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/doxycycline.jpg" alt="Doxycycline 100mg">
+          <b>Doxycycline 100mg</b>
+          <small>Doxycycline · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Doxycycline 100mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/clindamycin.jpg" alt="Clindamycin 300mg">
+          <b>Clindamycin 300mg</b>
+          <small>Clindamycin · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Clindamycin 300mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/metronidazole.jpg" alt="Metronidazole 500mg">
+          <b>Metronidazole 500mg</b>
+          <small>Metronidazole · Antibiotic/Antiprotozoal · Rx</small>
+          <div class="med-foot">
+            <span class="price">6.00 PHP</span>
+            <button type="button" class="btn add" data-name="Metronidazole 500mg" data-price="6">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/cotrimoxazole.jpg" alt="Cotrimoxazole 800/160mg">
+          <b>Cotrimoxazole 800/160mg</b>
+          <small>Sulfamethoxazole-trimethoprim · Antibiotic · Rx</small>
+          <div class="med-foot">
+            <span class="price">6.00 PHP</span>
+            <button type="button" class="btn add" data-name="Cotrimoxazole 800/160mg" data-price="6">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/nitrofurantoin.jpg" alt="Nitrofurantoin 100mg">
+          <b>Nitrofurantoin 100mg</b>
+          <small>Nitrofurantoin · Antibiotic (urinary) · Rx</small>
+          <div class="med-foot">
+            <span class="price">12.00 PHP</span>
+            <button type="button" class="btn add" data-name="Nitrofurantoin 100mg" data-price="12">Add to cart</button>
+          </div>
+        </div>
+
+        <!--  Antifungals, antivirals and antiparasitics -->
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/fluconazole.jpg" alt="Fluconazole 150mg">
+          <b>Fluconazole 150mg</b>
+          <small>Fluconazole · Antifungal · Rx</small>
+          <div class="med-foot">
+            <span class="price">40.00 PHP</span>
+            <button type="button" class="btn add" data-name="Fluconazole 150mg" data-price="40">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/terbinafine.jpg" alt="Terbinafine 250mg">
+          <b>Terbinafine 250mg</b>
+          <small>Terbinafine · Antifungal · Rx</small>
+          <div class="med-foot">
+            <span class="price">35.00 PHP</span>
+            <button type="button" class="btn add" data-name="Terbinafine 250mg" data-price="35">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/acyclovir.jpg" alt="Acyclovir 400mg">
+          <b>Acyclovir 400mg</b>
+          <small>Acyclovir · Antiviral · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Acyclovir 400mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/valacyclovir.jpg" alt="Valacyclovir 500mg">
+          <b>Valacyclovir 500mg</b>
+          <small>Valacyclovir · Antiviral · Rx</small>
+          <div class="med-foot">
+            <span class="price">40.00 PHP</span>
+            <button type="button" class="btn add" data-name="Valacyclovir 500mg" data-price="40">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/oseltamivir.jpg" alt="Oseltamivir 75mg">
+          <b>Oseltamivir 75mg</b>
+          <small>Oseltamivir · Antiviral · Rx</small>
+          <div class="med-foot">
+            <span class="price">60.00 PHP</span>
+            <button type="button" class="btn add" data-name="Oseltamivir 75mg" data-price="60">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/albendazole.jpg" alt="Albendazole 400mg">
+          <b>Albendazole 400mg</b>
+          <small>Albendazole · Anthelmintic · Rx</small>
+          <div class="med-foot">
+            <span class="price">25.00 PHP</span>
+            <button type="button" class="btn add" data-name="Albendazole 400mg" data-price="25">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med antibiotic">
+          <img loading="lazy" class="img-placeholder" src="Photos/ivermectin.jpg" alt="Ivermectin 6mg">
+          <b>Ivermectin 6mg</b>
+          <small>Ivermectin · Antiparasitic · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Ivermectin 6mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <!--  Heart, blood pressure and cholesterol  -->
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/amlodipine.jpg" alt="Amlodipine 5mg">
+          <b>Amlodipine 5mg</b>
+          <small>Amlodipine · Antihypertensive · Rx</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Amlodipine 5mg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/nifedipine.jpg" alt="Nifedipine 30mg">
+          <b>Nifedipine 30mg</b>
+          <small>Nifedipine · Antihypertensive · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Nifedipine 30mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/losartan.jpg" alt="Losartan 50mg">
+          <b>Losartan 50mg</b>
+          <small>Losartan · Antihypertensive · Rx</small>
+          <div class="med-foot">
+            <span class="price">7.00 PHP</span>
+            <button type="button" class="btn add" data-name="Losartan 50mg" data-price="7">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/telmisartan.jpg" alt="Telmisartan 40mg">
+          <b>Telmisartan 40mg</b>
+          <small>Telmisartan · Antihypertensive · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Telmisartan 40mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/valsartan.jpg" alt="Valsartan 80mg">
+          <b>Valsartan 80mg</b>
+          <small>Valsartan · Antihypertensive · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Valsartan 80mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/irbesartan.jpg" alt="Irbesartan 150mg">
+          <b>Irbesartan 150mg</b>
+          <small>Irbesartan · Antihypertensive · Rx</small>
+          <div class="med-foot">
+            <span class="price">18.00 PHP</span>
+            <button type="button" class="btn add" data-name="Irbesartan 150mg" data-price="18">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/lisinopril.jpg" alt="Lisinopril 10mg">
+          <b>Lisinopril 10mg</b>
+          <small>Lisinopril · Antihypertensive · Rx</small>
+          <div class="med-foot">
+            <span class="price">6.00 PHP</span>
+            <button type="button" class="btn add" data-name="Lisinopril 10mg" data-price="6">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/metoprolol.jpg" alt="Metoprolol 50mg">
+          <b>Metoprolol 50mg</b>
+          <small>Metoprolol · Beta blocker · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Metoprolol 50mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/bisoprolol.png" alt="Bisoprolol 5mg">
+          <b>Bisoprolol 5mg</b>
+          <small>Bisoprolol · Beta blocker · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Bisoprolol 5mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/atenolol.jpg" alt="Atenolol 50mg">
+          <b>Atenolol 50mg</b>
+          <small>Atenolol · Beta blocker · Rx</small>
+          <div class="med-foot">
+            <span class="price">4.00 PHP</span>
+            <button type="button" class="btn add" data-name="Atenolol 50mg" data-price="4">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/carvedilol.jpg" alt="Carvedilol 12.5mg">
+          <b>Carvedilol 12.5mg</b>
+          <small>Carvedilol · Beta blocker · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Carvedilol 12.5mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/furosemide.jpg" alt="Furosemide 40mg">
+          <b>Furosemide 40mg</b>
+          <small>Furosemide · Diuretic · Rx</small>
+          <div class="med-foot">
+            <span class="price">4.00 PHP</span>
+            <button type="button" class="btn add" data-name="Furosemide 40mg" data-price="4">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/hydrochlorothiazide.jpg" alt="Hydrochlorothiazide 25mg">
+          <b>Hydrochlorothiazide 25mg</b>
+          <small>Hydrochlorothiazide · Diuretic · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Hydrochlorothiazide 25mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/spironolactone.jpg" alt="Spironolactone 25mg">
+          <b>Spironolactone 25mg</b>
+          <small>Spironolactone · Diuretic · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Spironolactone 25mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/clopidogrel.jpg" alt="Clopidogrel 75mg">
+          <b>Clopidogrel 75mg</b>
+          <small>Clopidogrel · Antiplatelet · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Clopidogrel 75mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/aspirin.jpg" alt="Aspirin 80mg">
+          <b>Aspirin 80mg</b>
+          <small>Acetylsalicylic acid · Antiplatelet · OTC</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Aspirin 80mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/atorvastatin.jpg" alt="Atorvastatin 20mg">
+          <b>Atorvastatin 20mg</b>
+          <small>Atorvastatin · Cholesterol · Rx</small>
+          <div class="med-foot">
+            <span class="price">12.00 PHP</span>
+            <button type="button" class="btn add" data-name="Atorvastatin 20mg" data-price="12">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/rosuvastatin.jpg" alt="Rosuvastatin 10mg">
+          <b>Rosuvastatin 10mg</b>
+          <small>Rosuvastatin · Cholesterol · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Rosuvastatin 10mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med heart">
+          <img loading="lazy" class="img-placeholder" src="Photos/simvastatin.jpg" alt="Simvastatin 20mg">
+          <b>Simvastatin 20mg</b>
+          <small>Simvastatin · Cholesterol · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Simvastatin 20mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <!--  Diabetes  -->
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/metformin.jpg" alt="Metformin 500mg">
+          <b>Metformin 500mg</b>
+          <small>Metformin · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">4.00 PHP</span>
+            <button type="button" class="btn add" data-name="Metformin 500mg" data-price="4">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/gliclazide.jpg" alt="Gliclazide 80mg">
+          <b>Gliclazide 80mg</b>
+          <small>Gliclazide · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Gliclazide 80mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/glimepiride.jpg" alt="Glimepiride 2mg">
+          <b>Glimepiride 2mg</b>
+          <small>Glimepiride · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Glimepiride 2mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/glibenclamide.jpg" alt="Glibenclamide 5mg">
+          <b>Glibenclamide 5mg</b>
+          <small>Glibenclamide · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Glibenclamide 5mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/pioglitazone.jpg" alt="Pioglitazone 30mg">
+          <b>Pioglitazone 30mg</b>
+          <small>Pioglitazone · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">12.00 PHP</span>
+            <button type="button" class="btn add" data-name="Pioglitazone 30mg" data-price="12">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/sitagliptin.jpg" alt="Sitagliptin 50mg">
+          <b>Sitagliptin 50mg</b>
+          <small>Sitagliptin · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">35.00 PHP</span>
+            <button type="button" class="btn add" data-name="Sitagliptin 50mg" data-price="35">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/vildagliptin.jpg" alt="Vildagliptin 50mg">
+          <b>Vildagliptin 50mg</b>
+          <small>Vildagliptin · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">30.00 PHP</span>
+            <button type="button" class="btn add" data-name="Vildagliptin 50mg" data-price="30">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/empagliflozin.jpg" alt="Empagliflozin 10mg">
+          <b>Empagliflozin 10mg</b>
+          <small>Empagliflozin · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">90.00 PHP</span>
+            <button type="button" class="btn add" data-name="Empagliflozin 10mg" data-price="90">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med diabetes">
+          <img loading="lazy" class="img-placeholder" src="Photos/dapagliflozin.jpg" alt="Dapagliflozin 10mg">
+          <b>Dapagliflozin 10mg</b>
+          <small>Dapagliflozin · Antidiabetic · Rx</small>
+          <div class="med-foot">
+            <span class="price">80.00 PHP</span>
+            <button type="button" class="btn add" data-name="Dapagliflozin 10mg" data-price="80">Add to cart</button>
+          </div>
+        </div>
+
+        <!--  Stomach and digestion  -->
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/omeprazole.jpg" alt="Omeprazole 20mg">
+          <b>Omeprazole 20mg</b>
+          <small>Omeprazole · Antacid/PPI · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Omeprazole 20mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/esomeprazole.jpg" alt="Esomeprazole 40mg">
+          <b>Esomeprazole 40mg</b>
+          <small>Esomeprazole · Antacid/PPI · Rx</small>
+          <div class="med-foot">
+            <span class="price">30.00 PHP</span>
+            <button type="button" class="btn add" data-name="Esomeprazole 40mg" data-price="30">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/pantoprazole.jpg" alt="Pantoprazole 40mg">
+          <b>Pantoprazole 40mg</b>
+          <small>Pantoprazole · Antacid/PPI · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Pantoprazole 40mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/lansoprazole.jpg" alt="Lansoprazole 30mg">
+          <b>Lansoprazole 30mg</b>
+          <small>Lansoprazole · Antacid/PPI · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Lansoprazole 30mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/famotidine.jpg" alt="Famotidine 20mg">
+          <b>Famotidine 20mg</b>
+          <small>Famotidine · Antacid/H2 blocker · OTC</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Famotidine 20mg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/domperidone.jpg" alt="Domperidone 10mg">
+          <b>Domperidone 10mg</b>
+          <small>Domperidone · Anti-nausea · Rx</small>
+          <div class="med-foot">
+            <span class="price">6.00 PHP</span>
+            <button type="button" class="btn add" data-name="Domperidone 10mg" data-price="6">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/metoclopramide.jpg" alt="Metoclopramide 10mg">
+          <b>Metoclopramide 10mg</b>
+          <small>Metoclopramide · Anti-nausea · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Metoclopramide 10mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/ondansetron.jpg" alt="Ondansetron 8mg">
+          <b>Ondansetron 8mg</b>
+          <small>Ondansetron · Anti-nausea · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Ondansetron 8mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/hyoscine-butylbromide.jpg" alt="Hyoscine butylbromide 10mg">
+          <b>Hyoscine butylbromide 10mg</b>
+          <small>Hyoscine butylbromide · Antispasmodic · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Hyoscine butylbromide 10mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med stomach gut">
+          <img loading="lazy" class="img-placeholder" src="Photos/loperamide.jpg" alt="Loperamide 2mg">
+          <b>Loperamide 2mg</b>
+          <small>Loperamide · Anti-diarrheal · OTC</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Loperamide 2mg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <!--  Respiratory -->
+        <div class="card med respiratory resp">
+          <img loading="lazy" class="img-placeholder" src="Photos/salbutamol.jpg" alt="Salbutamol 2mg">
+          <b>Salbutamol 2mg</b>
+          <small>Salbutamol · Bronchodilator · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Salbutamol 2mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med respiratory resp">
+          <img loading="lazy" class="img-placeholder" src="Photos/montelukast.jpg" alt="Montelukast 10mg">
+          <b>Montelukast 10mg</b>
+          <small>Montelukast · Antiasthmatic · Rx</small>
+          <div class="med-foot">
+            <span class="price">30.00 PHP</span>
+            <button type="button" class="btn add" data-name="Montelukast 10mg" data-price="30">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med respiratory resp">
+          <img loading="lazy" class="img-placeholder" src="Photos/ambroxol.jpg" alt="Ambroxol 30mg">
+          <b>Ambroxol 30mg</b>
+          <small>Ambroxol · Mucolytic · OTC</small>
+          <div class="med-foot">
+            <span class="price">4.00 PHP</span>
+            <button type="button" class="btn add" data-name="Ambroxol 30mg" data-price="4">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med respiratory resp">
+          <img loading="lazy" class="img-placeholder" src="Photos/carbocisteine.jpg" alt="Carbocisteine 500mg">
+          <b>Carbocisteine 500mg</b>
+          <small>Carbocisteine · Mucolytic · OTC</small>
+          <div class="med-foot">
+            <span class="price">6.00 PHP</span>
+            <button type="button" class="btn add" data-name="Carbocisteine 500mg" data-price="6">Add to cart</button>
+          </div>
+        </div>
+
+        <!-- Mental health, sleep and nerves  -->
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/sertraline.jpg" alt="Sertraline 50mg">
+          <b>Sertraline 50mg</b>
+          <small>Sertraline · Antidepressant · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Sertraline 50mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/escitalopram.jpg" alt="Escitalopram 10mg">
+          <b>Escitalopram 10mg</b>
+          <small>Escitalopram · Antidepressant · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Escitalopram 10mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/fluoxetine.jpg" alt="Fluoxetine 20mg">
+          <b>Fluoxetine 20mg</b>
+          <small>Fluoxetine · Antidepressant · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Fluoxetine 20mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/amitriptyline.jpg" alt="Amitriptyline 25mg">
+          <b>Amitriptyline 25mg</b>
+          <small>Amitriptyline · Antidepressant · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Amitriptyline 25mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/mirtazapine.jpg" alt="Mirtazapine 30mg">
+          <b>Mirtazapine 30mg</b>
+          <small>Mirtazapine · Antidepressant · Rx</small>
+          <div class="med-foot">
+            <span class="price">20.00 PHP</span>
+            <button type="button" class="btn add" data-name="Mirtazapine 30mg" data-price="20">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/alprazolam.jpg" alt="Alprazolam 0.5mg">
+          <b>Alprazolam 0.5mg</b>
+          <small>Alprazolam · Anxiolytic (controlled) · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Alprazolam 0.5mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/clonazepam.jpg" alt="Clonazepam 0.5mg">
+          <b>Clonazepam 0.5mg</b>
+          <small>Clonazepam · Anticonvulsant/Anxiolytic (controlled) · Rx</small>
+          <div class="med-foot">
+            <span class="price">10.00 PHP</span>
+            <button type="button" class="btn add" data-name="Clonazepam 0.5mg" data-price="10">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/diazepam.jpg" alt="Diazepam 5mg">
+          <b>Diazepam 5mg</b>
+          <small>Diazepam · Anxiolytic (controlled) · Rx</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Diazepam 5mg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/pregabalin.jpg" alt="Pregabalin 75mg">
+          <b>Pregabalin 75mg</b>
+          <small>Pregabalin · Nerve pain · Rx</small>
+          <div class="med-foot">
+            <span class="price">25.00 PHP</span>
+            <button type="button" class="btn add" data-name="Pregabalin 75mg" data-price="25">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/gabapentin.jpg" alt="Gabapentin 300mg">
+          <b>Gabapentin 300mg</b>
+          <small>Gabapentin · Nerve pain/Anticonvulsant · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Gabapentin 300mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med mental mind">
+          <img loading="lazy" class="img-placeholder" src="Photos/carbamazepine.jpg" alt="Carbamazepine 200mg">
+          <b>Carbamazepine 200mg</b>
+          <small>Carbamazepine · Anticonvulsant · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Carbamazepine 200mg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <!--  Hormones, gout, urology and steroids  -->
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/levothyroxine.jpg" alt="Levothyroxine 50mcg">
+          <b>Levothyroxine 50mcg</b>
+          <small>Levothyroxine · Thyroid hormone · Rx</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Levothyroxine 50mcg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/prednisone.jpg" alt="Prednisone 5mg">
+          <b>Prednisone 5mg</b>
+          <small>Prednisone · Corticosteroid · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Prednisone 5mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/methylprednisolone.jpg" alt="Methylprednisolone 16mg">
+          <b>Methylprednisolone 16mg</b>
+          <small>Methylprednisolone · Corticosteroid · Rx</small>
+          <div class="med-foot">
+            <span class="price">15.00 PHP</span>
+            <button type="button" class="btn add" data-name="Methylprednisolone 16mg" data-price="15">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/dexamethasone.jpg" alt="Dexamethasone 4mg">
+          <b>Dexamethasone 4mg</b>
+          <small>Dexamethasone · Corticosteroid · Rx</small>
+          <div class="med-foot">
+            <span class="price">5.00 PHP</span>
+            <button type="button" class="btn add" data-name="Dexamethasone 4mg" data-price="5">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/allopurinol.jpg" alt="Allopurinol 100mg">
+          <b>Allopurinol 100mg</b>
+          <small>Allopurinol · Gout · Rx</small>
+          <div class="med-foot">
+            <span class="price">3.00 PHP</span>
+            <button type="button" class="btn add" data-name="Allopurinol 100mg" data-price="3">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/colchicine.jpg" alt="Colchicine 500mcg">
+          <b>Colchicine 500mcg</b>
+          <small>Colchicine · Gout · Rx</small>
+          <div class="med-foot">
+            <span class="price">8.00 PHP</span>
+            <button type="button" class="btn add" data-name="Colchicine 500mcg" data-price="8">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/febuxostat.jpg" alt="Febuxostat 40mg">
+          <b>Febuxostat 40mg</b>
+          <small>Febuxostat · Gout · Rx</small>
+          <div class="med-foot">
+            <span class="price">25.00 PHP</span>
+            <button type="button" class="btn add" data-name="Febuxostat 40mg" data-price="25">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/tamsulosin.jpg" alt="Tamsulosin 0.4mg">
+          <b>Tamsulosin 0.4mg</b>
+          <small>Tamsulosin · Urology · Rx</small>
+          <div class="med-foot">
+            <span class="price">25.00 PHP</span>
+            <button type="button" class="btn add" data-name="Tamsulosin 0.4mg" data-price="25">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/sildenafil.jpg" alt="Sildenafil 50mg">
+          <b>Sildenafil 50mg</b>
+          <small>Sildenafil · Erectile dysfunction · Rx</small>
+          <div class="med-foot">
+            <span class="price">30.00 PHP</span>
+            <button type="button" class="btn add" data-name="Sildenafil 50mg" data-price="30">Add to cart</button>
+          </div>
+        </div>
+
+        <div class="card med other">
+          <img loading="lazy" class="img-placeholder" src="Photos/tadalafil.jpg" alt="Tadalafil 20mg">
+          <b>Tadalafil 20mg</b>
+          <small>Tadalafil · Erectile dysfunction · Rx</small>
+          <div class="med-foot">
+            <span class="price">40.00 PHP</span>
+            <button type="button" class="btn add" data-name="Tadalafil 20mg" data-price="40">Add to cart</button>
+          </div>
+        </div>
+
+
+      </div>
+
+      <small> Medicines marked Rx need a doctor's prescription: <a class="link" href="services.html#prescription">upload yours here</a>.</small>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+
+  <script>
+    // Hide a medicine picture until its file is added to the Photos folder
+    document.querySelectorAll('.med img').forEach(function (img) {
+      function hide() { img.style.display = 'none'; }
+      img.addEventListener('error', hide);
+      if (img.complete && img.naturalWidth === 0) hide();
+    });
+  </script>
+
+</body>
+
+</html>

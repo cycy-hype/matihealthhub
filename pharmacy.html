@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pharmacy | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right">
+      <a class="btn solid-botton" href="emergency.html">Emergency</a>
+      <a class="btn" href="settings.html">Settings</a>
+      <a class="btn" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <h1>Pharmacy Locator</h1>
+      <p>Find pharmacies near you, see who is open now, and who delivers.</p>
+    </section>
+
+    <div class="wrap">
+
+      <h2>Nearby pharmacies</h2>
+
+      <!-- filter: radios must stay right before .chips and .card -->
+      <input type="radio" name="pfilter" id="p-all" checked>
+      <input type="radio" name="pfilter" id="p-open">
+      <input type="radio" name="pfilter" id="p-del">
+
+      <div class="chips">
+        <label class="chip" for="p-all">All</label>
+        <label class="chip" for="p-open">Open now</label>
+        <label class="chip" for="p-del">Delivery</label>
+      </div>
+
+      <div class="card scroll scroller">
+
+         <div class="row open delivery">
+    <span class="pharm">
+      <img loading="lazy" class="pharm-logo" src="Photos/rose.png" alt="Rose Pharmacy logo">
+      <span>
+        <b>Rose Pharmacy</b><br>
+        <small class="sectext">0.4km · open until 10 PM · delivery</small>
+      </span>
+    </span>
+    <span class="rightside">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/Rose+Pharmacy+Mati+City">Directions</a>
+      <a class="btn solid-botton" href="medicine.html">Order</a>
+    </span>
+  </div>
+
+  <div class="row open">
+    <span class="pharm">
+      <img loading="lazy" class="pharm-logo" src="Photos/merc.png" alt="Mercury Drug logo">
+      <span>
+        <b>Mercury Drug</b><br>
+        <small class="sectext">1.4km · open 24/7 · pick up only</small>
+      </span>
+    </span>
+    <span class="rightside">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/Mercury+Drug+Mati+City">Directions</a>
+      <a class="btn solid-botton" href="medicine.html">Order</a>
+    </span>
+  </div>
+
+  <div class="row open delivery">
+    <span class="pharm">
+      <img loading="lazy" class="pharm-logo" src="Photos/nio.jpg" alt="NOIME Pharmacy logo">
+      <span>
+        <b>NOIME Pharmacy</b><br>
+        <small class="sectext">1.8km · open until 10 PM · delivery</small>
+      </span>
+    </span>
+    <span class="rightside">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/NOIME+Pharmacy+Mati+City">Directions</a>
+      <a class="btn solid-botton" href="medicine.html">Order</a>
+    </span>
+  </div>
+
+  <div class="row open delivery">
+    <span class="pharm">
+      <img loading="lazy" class="pharm-logo" src="Photos/wond.jpg" alt="Wonderland Pharmacy logo">
+      <span>
+        <b>Wonderland Pharmacy</b><br>
+        <small class="sectext">2.2km · open until 10 PM · delivery</small>
+      </span>
+    </span>
+    <span class="rightside">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/Wonderland+Pharmacy+Mati+City">Directions</a>
+      <a class="btn solid-botton" href="medicine.html">Order</a>
+    </span>
+  </div>
+
+</div>
+
+      <h2>Need a refill?</h2>
+      <div class="card">
+        <p class="sectext">Send a photo of your prescription and a partner pharmacy will check and prepare your order.</p>
+        <a class="btn solid-botton" href="services.html#prescription">Upload prescription</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>

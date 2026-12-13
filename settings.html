@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right">
+      <a class="btn solid-botton" href="emergency.html">Emergency</a>
+      <a class="btn solid-botton" href="settings.html">Settings</a>
+      <a class="btn" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <h1>Settings</h1>
+      <p>Manage your profile and how Mati Health Hub works for you.</p>
+    </section>
+
+    <div class="wrap">
+
+      <div class="grid g2 settings">
+
+        <div class="card">
+          <h3>Profile</h3>
+          <label>Full name
+            <input type="text" id="fullname" data-save placeholder="Your full name" autocomplete="name">
+          </label>
+          <label>Phone
+            <input type="tel" id="phone" data-save placeholder="09XX XXX XXXX" autocomplete="tel">
+          </label>
+          <label>Email
+            <input type="email" id="email" data-save placeholder="you@example.com" autocomplete="email">
+          </label>
+          <small>Saved automatically in this browser.</small>
+        </div>
+<div class="card">
+  <h3>Account</h3>
+
+  <!-- Shown when logged in -->
+  <div id="accountIn" hidden>
+    <div class="item">
+      <span>
+        <b id="accName"></b>
+        <small id="accEmail"></small>
+      </span>
+      <span class="btns">
+        <button id="logoutBtn" class="btn call">Sign out</button>
+      </span>
+    </div>
+  </div>
+
+  <!-- Shown when logged out -->
+  <p id="accountOut" class="sectext">
+    You are not signed in. <a class="link" href="login.html">Login</a>
+  </p>
+</div>
+          
+
+        <div class="card">
+          <h3>Preferences</h3>
+
+          <label class="preference">
+            <span>
+              <b>Use my location</b>
+              <small>Find the nearest hospitals and pharmacies.</small>
+            </span>
+            <input class="toggle" type="checkbox" id="pref-location" data-save>
+          </label>
+
+          <label class="preference">
+            <span>
+              <b>Appointment reminders</b>
+              <small>24 hours and 2 hours before.</small>
+            </span>
+            <input class="toggle" type="checkbox" id="pref-appointments" data-save>
+          </label>
+
+          <label class="preference">
+            <span>
+              <b>Order updates</b>
+              <small>Status and delivery tracking.</small>
+            </span>
+            <input class="toggle" type="checkbox" id="pref-orders" data-save>
+          </label>
+
+          <label class="preference">
+            <span>
+              <b>Medicine reminders</b>
+              <small>Dose and refill alerts.</small>
+            </span>
+            <input class="toggle" type="checkbox" id="pref-medicine" data-save>
+          </label>
+
+          <label class="preference">
+            <span>
+              <b>Health tips</b>
+              <small>Occasional articles.</small>
+            </span>
+            <input class="toggle" type="checkbox" id="pref-tips" data-save>
+          </label>
+
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+<script src="main.js"></script>
+<script>
+  // Save profile and preferences in this browser
+  var fields = document.querySelectorAll('[data-save]');
+
+  fields.forEach(function (el) {
+    var key = 'mh-' + el.id;
+    try {
+      var saved = localStorage.getItem(key);
+      if (saved !== null) {
+        if (el.type === 'checkbox') el.checked = saved === '1';
+        else el.value = saved;
+      }
+    } catch (e) {}
+
+    el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', function () {
+      try {
+        localStorage.setItem(key, el.type === 'checkbox' ? (el.checked ? '1' : '0') : el.value);
+      } catch (e) {}
+    });
+  });
+
+  // Account: show Sign out when logged in
+  (function () {
+    var user = null;
+    try { user = JSON.parse(localStorage.getItem('user')); } catch (e) {}
+
+    var inBox = document.getElementById('accountIn');
+    var outBox = document.getElementById('accountOut');
+    var btn = document.getElementById('logoutBtn');
+    if (!inBox || !outBox || !btn) return;
+
+    if (user) {
+      inBox.hidden = false;
+      outBox.hidden = true;
+      document.getElementById('accName').textContent = user.name || 'Signed in';
+      document.getElementById('accEmail').textContent = user.email || '';
+    }
+
+    btn.addEventListener('click', function () {
+      try { localStorage.removeItem('user'); } catch (e) {}
+      window.location.href = 'login.html';
+    });
+  })();
+</script>
+
+</body>
+</html>

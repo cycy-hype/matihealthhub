@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right">
+      <a class="btn" href="emergency.html">Emergency</a>
+      <a class="btn" href="settings.html">Settings</a>
+      <a class="btn" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <h1>Our Services</h1>
+      <p>Everything you need to find care, book a visit and get your medicine in one place.</p>
+    </section>
+
+    <div class="wrap">
+
+      <h2>What we offer</h2>
+      <div class="grid services">
+
+        <div class="card">
+          <h3>Hospital finder</h3>
+          <p class="sectext">Locate the nearest hospital with distance and directions.</p>
+          <a class="btn" href="hospital.html">Open</a>
+        </div>
+
+        <div class="card">
+          <h3>Pharmacy locator</h3>
+          <p class="sectext">See pharmacies open now, with delivery options.</p>
+          <a class="btn" href="pharmacy.html">Open</a>
+        </div>
+
+        <div class="card">
+          <h3>Medicine shop</h3>
+          <p class="sectext">Order medicines for pickup or delivery.</p>
+          <a class="btn" href="medicine.html">Open</a>
+        </div>
+
+        <div class="card">
+          <h3>Book appointment</h3>
+          <p class="sectext">Choose a doctor, date and time online.</p>
+          <a class="btn" href="appointments.html">Open</a>
+        </div>
+
+        <div class="card">
+          <h3>Teleconsultation</h3>
+          <p class="sectext">Video or phone visit with a doctor.</p>
+          <a class="btn" href="appointments.html">Open</a>
+        </div>
+
+        <div class="card">
+          <h3>Prescription Upload</h3>
+          <p class="sectext">Send your prescription for verification.</p>
+          <a class="btn" href="#prescription">Open</a>
+        </div>
+
+        <div class="card">
+          <h3>Reminder</h3>
+          <p class="sectext">Get alerts for doses and refills.</p>
+          <a class="btn" href="settings.html">Open</a>
+        </div>
+
+        <div class="card">
+          <h3>Emergency help</h3>
+          <p class="sectext">Quick access to emergency numbers and first aid tips.</p>
+          <a class="btn call" href="emergency.html">Open</a>
+        </div>
+      </div>
+
+      <h2>How it works</h2>
+      <div class="card">
+        <div class="item">
+          <span><b>1. Search</b><br><small class="sectext">Look for a hospital, pharmacy or medicine.</small></span>
+        </div>
+        <div class="item">
+          <span><b>2. Choose</b><br><small class="sectext">Compare options and pick the one that suits you.</small></span>
+        </div>
+        <div class="item">
+          <span><b>3. Book or order</b><br><small class="sectext">Set an appointment or place your medicine order.</small></span>
+        </div>
+        <div class="item">
+          <span><b>4. Get care</b><br><small class="sectext">Visit the hospital or receive your medicine.</small></span>
+        </div>
+      </div>
+
+      <h2 id="prescription">Upload prescription</h2>
+      <div class="card">
+        <form action="cart.html" method="get">
+          <label>Full name
+            <input type="text" name="name" placeholder="Your full name">
+          </label>
+          <label>Phone number
+            <input type="tel" name="phone" placeholder="09XX XXX XXXX">
+          </label>
+          <label>Prescription photo or PDF
+            <input type="file" name="prescription" accept="image/*,.pdf">
+          </label>
+          <label>Notes (optional)
+            <textarea name="notes" rows="3" placeholder="Anything the pharmacy should know"></textarea>
+          </label>
+          <button class="btn solid-botton" type="submit">Send prescription</button>
+        </form>
+        <small>Only upload prescriptions issued by a licensed doctor.</small>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>

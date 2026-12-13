@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appointments | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right">
+      <a class="btn solid-botton" href="emergency.html">Emergency</a>
+      <a class="btn" href="settings.html">Settings</a>
+      <a class="btn" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <h1>Appointments</h1>
+      <p>Book a visit with a doctor and keep track of your appointments.</p>
+    </section>
+
+    <div class="wrap">
+
+      <h2>Book an appointment</h2>
+      <form class="card" id="bookingForm" novalidate>
+        <div class="grid g2">
+          <label>Hospital
+            <select id="ap-hospital">
+              <option value="Provincial Medical Center">Provincial Medical Center</option>
+              <option value="St. Camillus Hospital of Mati">St. Camillus Hospital of Mati</option>
+              <option value="Polyclinic">Polyclinic</option>
+            </select>
+          </label>
+          <label>Doctor
+            <select id="ap-doctor">
+              <option value="">Any available doctor</option>
+              <option value="Dr. Maria Santos">Dr. Maria Santos (Cardiology)</option>
+              <option value="Dr. Paolo Reyes">Dr. Paolo Reyes (Pediatrics)</option>
+              <option value="Dr. Lina Cruz">Dr. Lina Cruz (General)</option>
+            </select>
+          </label>
+          <label>Date
+            <input type="date" id="ap-date">
+          </label>
+          <label>Time
+            <select id="ap-time">
+              <option value="08:00">8:00 AM</option>
+              <option value="09:00">9:00 AM</option>
+              <option value="10:00">10:00 AM</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="15:00">3:00 PM</option>
+              <option value="16:00">4:00 PM</option>
+            </select>
+          </label>
+          <label>Your name
+            <input type="text" id="ap-name" placeholder="Your full name" autocomplete="name">
+          </label>
+          <label>Phone
+            <input type="tel" id="ap-phone" placeholder="09XX XXX XXXX" autocomplete="tel">
+          </label>
+        </div>
+        <label>Reason for visit (optional)
+          <textarea id="ap-reason" rows="3" placeholder="For example: fever for 3 days"></textarea>
+        </label>
+        <button class="btn solid-botton" type="submit">Book appointment</button>
+      </form>
+
+      <h2 id="myAppts">My appointments</h2>
+
+      <!-- tabs: radios must stay right before .chips and the .content boxes -->
+      <input type="radio" name="atab" id="a-up" checked>
+      <input type="radio" name="atab" id="a-can">
+
+      <div class="chips">
+        <label class="chip" for="a-up">Upcoming</label>
+        <label class="chip" for="a-can">Cancelled</label>
+      </div>
+
+      <div class="content up">
+        <div id="upList"></div>
+      </div>
+
+      <div class="content can">
+        <div id="canList"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right">
+      <a class="btn solid-botton" href="emergency.html">Emergency</a>
+      <a class="btn" href="settings.html">Settings</a>
+      <a class="btn solid-botton" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <h1>Your Cart</h1>
+      <p>Check your medicines, then place your order.</p>
+    </section>
+
+    <div class="wrap">
+
+      <div class="cart-layout">
+
+        <div class="card">
+          <h3>Your items</h3>
+          <div id="cartList"></div>
+
+          <div class="empty" id="emptyMsg" hidden>
+            <p class="sectext">Your cart is empty.</p>
+            <a class="btn solid-botton" href="medicine.html">Browse medicine</a>
+          </div>
+        </div>
+
+        <form class="card" id="checkoutForm" novalidate>
+          <h3>Order summary</h3>
+
+          <div class="sum-line"><span>Subtotal</span><span id="subtotal">PHP 0.00</span></div>
+          <div class="sum-line"><span>Delivery fee</span><span id="fee">PHP 0.00</span></div>
+          <div class="sum-line sum-total"><span>Total</span><span id="total">PHP 0.00</span></div>
+
+          <label>Name
+            <input type="text" id="co-name" placeholder="Your full name" autocomplete="name">
+          </label>
+          <label>Phone
+            <input type="tel" id="co-phone" placeholder="09XX XXX XXXX" autocomplete="tel">
+          </label>
+          <label>Get your order by
+            <select id="co-method">
+              <option value="pickup">Pickup (free)</option>
+              <option value="delivery">Delivery</option>
+            </select>
+          </label>
+          <div id="addrWrap" hidden>
+            <label>Delivery address
+              <textarea id="co-address" rows="2" placeholder="House no., street, barangay"></textarea>
+            </label>
+          </div>
+
+          <p class="auth-msg" id="coMsg" role="alert"></p>
+          <button class="btn solid-botton wide" type="submit">Place order</button>
+          <small>Payment is made when you pick up or receive your order.</small>
+        </form>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+  <script>
+    var DELIVERY_FEE = 50; // change this to your real delivery fee
+
+    var listEl = document.getElementById('cartList');
+    var emptyEl = document.getElementById('emptyMsg');
+    var form = document.getElementById('checkoutForm');
+    var methodEl = document.getElementById('co-method');
+    var addrWrap = document.getElementById('addrWrap');
+    var msg = document.getElementById('coMsg');
+
+    function money(n) {
+      return 'PHP ' + n.toFixed(2);
+    }
+
+    function makeBtn(text, label, onClick) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn';
+      b.textContent = text;
+      b.setAttribute('aria-label', label);
+      b.addEventListener('click', onClick);
+      return b;
+    }
+
+    function render() {
+      var cart = getCart();
+      listEl.innerHTML = '';
+      emptyEl.hidden = cart.length > 0;
+
+      var subtotal = 0;
+
+      cart.forEach(function (item, i) {
+        subtotal += item.price * item.qty;
+
+        var row = document.createElement('div');
+        row.className = 'row';
+
+        var info = document.createElement('span');
+        var name = document.createElement('b');
+        name.textContent = item.name;
+        var each = document.createElement('small');
+        each.className = 'sectext';
+        each.textContent = money(item.price) + ' each';
+        info.appendChild(name);
+        info.appendChild(each);
+
+        var controls = document.createElement('span');
+        controls.className = 'rightside qty';
+
+        var minus = makeBtn('−', 'Decrease quantity of ' + item.name, function () {
+          if (item.qty > 1) { item.qty -= 1; } else { cart.splice(i, 1); }
+          saveCart(cart); render();
+        });
+        var qty = document.createElement('span');
+        qty.textContent = item.qty;
+        var plus = makeBtn('+', 'Increase quantity of ' + item.name, function () {
+          item.qty += 1;
+          saveCart(cart); render();
+        });
+        var line = document.createElement('span');
+        line.className = 'line-total';
+        line.textContent = money(item.price * item.qty);
+        var remove = makeBtn('Remove', 'Remove ' + item.name, function () {
+          cart.splice(i, 1);
+          saveCart(cart); render();
+        });
+
+        controls.appendChild(minus);
+        controls.appendChild(qty);
+        controls.appendChild(plus);
+        controls.appendChild(line);
+        controls.appendChild(remove);
+
+        row.appendChild(info);
+        row.appendChild(controls);
+        listEl.appendChild(row);
+      });
+
+      var delivery = methodEl.value === 'delivery' && cart.length > 0;
+      var fee = delivery ? DELIVERY_FEE : 0;
+
+      document.getElementById('subtotal').textContent = money(subtotal);
+      document.getElementById('fee').textContent = money(fee);
+      document.getElementById('total').textContent = money(subtotal + fee);
+      addrWrap.hidden = methodEl.value !== 'delivery';
+
+      updateCartCount();
+    }
+
+    methodEl.addEventListener('change', render);
+
+
+    // fill name and phone from the Settings page
+    try {
+      document.getElementById('co-name').value = localStorage.getItem('mh-fullname') || '';
+      document.getElementById('co-phone').value = localStorage.getItem('mh-phone') || '';
+    } catch (e) {}
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      msg.textContent = '';
+
+      if (getCart().length === 0) {
+        msg.textContent = 'Your cart is empty.';
+        return;
+      }
+      if (!document.getElementById('co-name').value.trim() ||
+          !document.getElementById('co-phone').value.trim()) {
+        msg.textContent = 'Please enter your name and phone number.';
+        return;
+      }
+      if (methodEl.value === 'delivery' &&
+          !document.getElementById('co-address').value.trim()) {
+        msg.textContent = 'Please enter your delivery address.';
+        return;
+      }
+      var items = getCart();
+      var subtotal = items.reduce(function (sum, it) { return sum + it.price * it.qty; }, 0);
+      var fee = methodEl.value === 'delivery' ? DELIVERY_FEE : 0;
+      var orders = getOrders();
+      orders.push({
+        number: 'MH-' + Date.now().toString().slice(-6),
+        date: new Date().toISOString(),
+        status: 'Placed',
+        items: items,
+        subtotal: subtotal,
+        fee: fee,
+        total: subtotal + fee,
+        method: methodEl.value,
+        address: document.getElementById('co-address').value.trim(),
+        name: document.getElementById('co-name').value.trim(),
+        phone: document.getElementById('co-phone').value.trim()
+      });
+      saveOrders(orders);
+
+      saveCart([]);
+      render();
+      form.innerHTML =
+        '<h3>Thank you!</h3>' +
+        '<p class="sectext">Your order has been placed. We will contact you to confirm it.</p>' +
+        '<a class="btn solid-botton" href="orders.html">View my orders</a>';
+    });
+
+    render();
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Orders | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right">
+      <a class="btn solid-botton" href="emergency.html">Emergency</a>
+      <a class="btn" href="settings.html">Settings</a>
+      <a class="btn" href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="banner">
+      <h1>My Orders</h1>
+      <p>See the medicines you ordered and where each order stands.</p>
+    </section>
+
+    <div class="wrap">
+
+      <div id="orderList"></div>
+
+      <div class="empty" id="noOrders" hidden>
+        <p class="sectext">You have no orders yet.</p>
+        <a class="btn solid-botton" href="medicine.html">Browse medicine</a>
+      </div>
+
+      <small>Orders are saved in this browser. Payment is made when you pick up or receive your order.</small>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+        <a href="#">Back to top ↑</a>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+  <script>
+    var listEl = document.getElementById('orderList');
+    var noEl = document.getElementById('noOrders');
+    var allOrders = [];
+
+    function money(n) {
+      return 'PHP ' + Number(n).toFixed(2);
+    }
+
+    // make an element; text is added as plain text, so nothing typed by a customer can break the page
+    function make(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) { e.className = cls; }
+      if (text !== undefined) { e.textContent = text; }
+      return e;
+    }
+
+    function sumLine(label, value, extra) {
+      var line = make('div', 'sum-line' + (extra ? ' ' + extra : ''));
+      line.appendChild(make('span', '', label));
+      line.appendChild(make('span', '', value));
+      return line;
+    }
+
+    function formatWhen(iso) {
+      return new Date(iso).toLocaleString('en-PH', {
+        year: 'numeric', month: 'short', day: 'numeric',
+        hour: 'numeric', minute: '2-digit'
+      });
+    }
+
+    function reorder(order) {
+      var cart = getCart();
+      order.items.forEach(function (it) {
+        var found = cart.find(function (c) { return c.name === it.name; });
+        if (found) {
+          found.qty += it.qty;
+        } else {
+          cart.push({ name: it.name, price: it.price, qty: it.qty });
+        }
+      });
+      saveCart(cart);
+      window.location.href = 'cart.html';
+    }
+
+    function cancelOrder(order) {
+      if (!confirm('Cancel order ' + order.number + '?')) {
+        return;
+      }
+      order.status = 'Cancelled';
+      saveOrders(allOrders);
+      render();
+    }
+
+    function render() {
+      allOrders = getOrders();
+      listEl.innerHTML = '';
+      noEl.hidden = allOrders.length > 0;
+
+      // newest order first
+      allOrders.slice().reverse().forEach(function (order) {
+        var card = make('div', 'card');
+        card.style.marginBottom = '16px';
+
+        // title, date and status
+        var top = make('div', 'titlebar');
+        var left = make('div');
+        left.appendChild(make('h3', '', 'Order ' + order.number));
+        left.appendChild(make('small', 'sectext', formatWhen(order.date)));
+        var status = make('span', 'chip' + (order.status === 'Cancelled' ? ' color-text' : ''), order.status);
+        top.appendChild(left);
+        top.appendChild(status);
+        card.appendChild(top);
+
+        // medicines
+        order.items.forEach(function (it) {
+          var row = make('div', 'item');
+          var info = make('span');
+          info.appendChild(make('b', '', it.name));
+          info.appendChild(make('small', 'sectext', it.qty + ' x ' + money(it.price)));
+          row.appendChild(info);
+          row.appendChild(make('span', 'line-total', money(it.price * it.qty)));
+          card.appendChild(row);
+        });
+
+        // totals
+        card.appendChild(sumLine('Subtotal', money(order.subtotal)));
+        card.appendChild(sumLine('Delivery fee', money(order.fee)));
+        card.appendChild(sumLine('Total', money(order.total), 'sum-total'));
+
+        // pickup or delivery, and who it is for
+        var how = order.method === 'delivery'
+          ? 'Delivery to: ' + order.address
+          : 'Pickup (free)';
+        card.appendChild(make('small', 'sectext', how));
+        card.appendChild(make('small', 'sectext', 'For: ' + order.name + ' · ' + order.phone));
+
+        // buttons
+        var btns = make('div', 'btns');
+        btns.style.marginTop = '12px';
+
+        var again = make('button', 'btn solid-botton', 'Order again');
+        again.type = 'button';
+        again.addEventListener('click', function () { reorder(order); });
+        btns.appendChild(again);
+
+        if (order.status === 'Placed') {
+          var cancel = make('button', 'btn call', 'Cancel order');
+          cancel.type = 'button';
+          cancel.addEventListener('click', function () { cancelOrder(order); });
+          btns.appendChild(cancel);
+        }
+
+        card.appendChild(btns);
+        listEl.appendChild(card);
+      });
+    }
+
+    render();
+  </script>
+
+</body>
+
+</html>

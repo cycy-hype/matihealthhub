@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Mati Health Hub</title>
+  <link rel="icon" type="image/jpeg" href="Photos/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+      <span class="brand-text">
+        <b class="brand-name">Mati Health Hub</b>
+        <small class="brand-sub">Online Platform</small>
+      </span>
+    </a>
+  </header>
+<main>
+  <div class="wrap">
+
+    <div class="card login">
+
+      <!-- Login form -->
+      <form id="loginForm">
+        <h1 class="center">Login</h1>
+        <p class="muted center">Welcome back to Mati Health Hub.</p>
+
+        <label>Email
+          <input id="lEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </label>
+
+        <label>Password
+          <input id="lPass" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+        </label>
+
+        <p id="loginMsg" class="coral-text" role="alert"></p>
+        <button class="btn primary full">Login</button>
+      </form>
+
+      <!-- Sign up form -->
+      <form id="signupForm" hidden>
+        <h1 class="center">Sign Up</h1>
+        <p class="muted center">Create your Mati Health Hub account.</p>
+
+        <label>Full name
+          <input id="sName" placeholder="Juan Dela Cruz" autocomplete="name" required>
+        </label>
+
+        <label>Email
+          <input id="sEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </label>
+
+        <label>Password
+          <input id="sPass" type="password" placeholder="At least 6 characters" autocomplete="new-password" minlength="6" required>
+        </label>
+
+        <label>Confirm password
+          <input id="sPass2" type="password" placeholder="Type it again" autocomplete="new-password" minlength="6" required>
+        </label>
+
+        <p id="signupMsg" class="coral-text" role="alert"></p>
+        <button class="btn primary full">Create account</button>
+      </form>
+
+      <!-- Tabs -->
+      <div class="row" style="justify-content:center;">
+        <button type="button" id="tabLogin" class="btn active">Login</button>
+        <button type="button" id="tabSignup" class="btn">Sign Up</button>
+      </div>
+
+    </div>
+
+  </div>
+</main>
+
+  <footer>
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="logo" src="Photos/logo.jpg" alt="Mati Health Hub logo">
+            <span class="brand-text">
+              <span class="brand-name">Mati Health Hub</span>
+              <span class="brand-sub">Online Platform</span>
+            </span>
+          </a>
+
+
+        <div class="footer-col">
+         <p class="footer-desc">
+            Mati Health Hub is a directory and ordering website with medicine data. It is not a substitute for medical advice. In an emergency, call your local emergency number right away.
+          </p>
+        </div>
+
+          <div class="socials">
+            <a class="fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=61596482960063" target="_blank" rel="noopener" aria-label="Facebook"></a>
+            <a class="fa-brands fa-tiktok" href="https://www.tiktok.com/@mati.health.hub?_r=1&_t=ZS-9BJu7ojVhjh" target="_blank" rel="noopener" aria-label="TikTok"></a>
+            <a class="fa-brands fa-youtube" href="https://youtube.com/@matihealthhub?si=UN8r_X4ATNJ10wOJ" target="_blank" rel="noopener" aria-label="YouTube"></a>
+            <a class="fa-brands fa-instagram" href="https://www.instagram.com/matihealthhub?srtk=dGdvM3cxa2JtcWo=" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span> &copy;2026&nbsp;Mati Health Hub.</span>
+        <span>  @CHRAJHCY All rights reserved.</span>
+      </div>
+
+    </div>
+  </footer>
+
+ <script>
+  (function () {
+    const $ = id => document.getElementById(id);
+
+    const tabLogin = $("tabLogin"), tabSignup = $("tabSignup");
+    const loginForm = $("loginForm"), signupForm = $("signupForm");
+    const loginMsg = $("loginMsg"), signupMsg = $("signupMsg");
+
+    // ----- Switch between Login and Sign Up -----
+    function showTab(which) {
+      const isLogin = which === "login";
+      loginForm.hidden = !isLogin;
+      signupForm.hidden = isLogin;
+      tabLogin.classList.toggle("active", isLogin);
+      tabSignup.classList.toggle("active", !isLogin);
+      loginMsg.textContent = "";
+      signupMsg.textContent = "";
+    }
+
+    tabLogin.onclick = () => showTab("login");
+    tabSignup.onclick = () => showTab("signup");
+
+    // Open on Sign Up when the link is index.html#signup
+    if (location.hash === "#signup") showTab("signup");
+
+    // ----- Saved accounts (demo: stored in this browser only) -----
+    const getUsers = () => {
+      try { return JSON.parse(localStorage.getItem("users")) || []; }
+      catch (err) { return []; }
+    };
+    const saveUsers = list => {
+      try { localStorage.setItem("users", JSON.stringify(list)); } catch (err) { }
+    };
+
+// ----- Sign up -----
+    signupForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = $("sName").value.trim();
+      const email = $("sEmail").value.trim().toLowerCase();
+      const pass = $("sPass").value;
+      const pass2 = $("sPass2").value;
+
+      if (pass.length < 6) {
+        signupMsg.textContent = "Password must be at least 6 characters.";
+        return;
+      }
+      if (pass !== pass2) {
+        signupMsg.textContent = "Passwords do not match.";
+        return;
+      }
+
+      const users = getUsers();
+      if (users.some(u => u.email === email)) {
+        signupMsg.textContent = "That email is already registered. Please log in.";
+        return;
+      }
+
+      users.push({ name: name, email: email, pass: pass });
+      saveUsers(users);
+
+      signupForm.reset();
+      showTab("login");
+      $("lEmail").value = email;
+      loginMsg.style.color = "var(--teal)";
+      loginMsg.textContent = "Account created. Please log in.";
+    });
+
+    // ----- Login -----
+    loginForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      loginMsg.style.color = "";
+
+      const email = $("lEmail").value.trim().toLowerCase();
+      const pass = $("lPass").value;
+      const user = getUsers().find(u => u.email === email && u.pass === pass);
+
+      if (!user) {
+        loginMsg.textContent = "Wrong email or password, or no account yet.";
+        return;
+      }
+
+      try {
+        localStorage.setItem("user", JSON.stringify({ name: user.name, email: user.email }));
+      } catch (err) { }
+
+      const next = new URLSearchParams(location.search).get("next");
+      window.location.href = /^[a-z]+\.html(\?.*)?$/.test(next) ? next : "index.html";
+    });
+  })();
+</script>
+
+</body>
+
+</html>
